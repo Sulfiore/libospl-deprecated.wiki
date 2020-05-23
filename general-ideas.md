@@ -1,0 +1,1 @@
+- compile dependencies from source for more cross-compatibility
